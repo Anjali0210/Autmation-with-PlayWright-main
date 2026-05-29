@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","25","Test Reports","chromium","Sun Sep 07 13:25:02 IST 2025","passed","Sun Sep 07 13:25:02 IST 2025","","OperationWebElements.spec.ts","",""
+"","3137","Verify product Price of Sauce Labs Backpack","chromium","Sun Sep 07 13:25:02 IST 2025","passed","Sun Sep 07 13:25:05 IST 2025","Order First Products Tests","OrderProducts.spec.ts","",""
+"","3470","Successful Login with Valid Credentials","chromium","Sun Sep 07 13:25:02 IST 2025","passed","Sun Sep 07 13:25:05 IST 2025","User Login Tests","UserLogin.spec.ts","",""
+"","1742","has title @smock","chromium","Sun Sep 07 13:25:02 IST 2025","passed","Sun Sep 07 13:25:03 IST 2025","","OperationWebElements.spec.ts","",""
+"","35121","test","chromium","Sat Sep 06 18:17:45 IST 2025","broken","Sat Sep 06 18:18:20 IST 2025","","OperationWebElements.spec.ts","",""
